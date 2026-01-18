@@ -5,7 +5,7 @@ import { ChevronDown } from 'lucide-react';
 export const Hero: React.FC = () => {
   return (
     <section className="relative h-screen min-h-[700px] flex items-center justify-center overflow-hidden">
-      {/* Background with parallax-like effect */}
+      {/* Background with parallax-like effect is added */}
       <div className="absolute inset-0 z-0">
         <div 
           className="absolute inset-0 bg-cover bg-center transition-transform duration-1000 scale-105"
@@ -46,7 +46,7 @@ export const Hero: React.FC = () => {
         {/* Small floating display image as seen in mockup */}
         <div className="absolute right-0 top-1/2 -translate-y-1/2 hidden lg:block w-[45%] h-[60%] border-[1px] border-[#C5A059]/30 rounded-lg overflow-hidden p-2 backdrop-blur-sm bg-white/5 animate-float">
           <img 
-            src="../ResinTableImages/MainPageTableImage.jpg" 
+            src="/ResinTableImages/MainPageTableImage.jpg" 
             alt="Main Piece"
             className="w-full h-full object-cover rounded shadow-2xl"
           />

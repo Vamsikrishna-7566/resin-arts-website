@@ -6,10 +6,10 @@ import { X, Maximize2 } from 'lucide-react';
 const CATEGORIES = ['ALL', 'BEACH ELEGANCE', 'AQUATIC SERENITY', 'ABSTRACT COSMOS'];
 
 const ITEMS = [
-  { id: 1, title: 'Pacific Shore', category: 'BEACH ELEGANCE', url: '../ResinTableImages/ModernFishesTable.webp' },
-  { id: 2, title: 'Amazon Deep', category: 'AQUATIC SERENITY', url: '../ResinTableImages/RoundTable.jpg' },
-  { id: 3, title: 'Golden Nebula', category: 'ABSTRACT COSMOS', url: '../ResinTableImages/AbstractTable.webp' },
-  { id: 4, title: 'Frozen Tide', category: 'BEACH ELEGANCE', url: '../ResinTableImages/LongResinTable.webp' },
+  { id: 1, title: 'Pacific Shore', category: 'BEACH ELEGANCE', url: '/ResinTableImages/ModernFishesTable.webp' },
+  { id: 2, title: 'Amazon Deep', category: 'AQUATIC SERENITY', url: '/ResinTableImages/RoundTable.jpg' },
+  { id: 3, title: 'Golden Nebula', category: 'ABSTRACT COSMOS', url: '/ResinTableImages/AbstractTable.webp' },
+  { id: 4, title: 'Frozen Tide', category: 'BEACH ELEGANCE', url: '/ResinTableImages/LongResinTable.webp' },
 ];
 
 export const Gallery: React.FC = () => {

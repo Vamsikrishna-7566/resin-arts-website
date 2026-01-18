@@ -68,7 +68,7 @@ export const ProcessVideo: React.FC = () => {
               <video 
                 ref={videoRef}
                 className="w-full h-full object-cover grayscale-[0.3] hover:grayscale-0 transition-all duration-700"
-                src="../ResinTableImages/IMG_0807.MOV"
+                src="/ResinTableImages/IMG_0807.MOV"
                 autoPlay
                 muted
                 loop

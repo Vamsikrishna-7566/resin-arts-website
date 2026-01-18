@@ -19,7 +19,7 @@ export const About: React.FC = () => {
           <div className="group">
             <div className="aspect-[4/3] overflow-hidden rounded-lg mb-6 gold-border gold-hover transition-all duration-500">
               <img 
-                src="../ResinTableImages/AbstractTable.webp"
+                src="/ResinTableImages/AbstractTable.webp"
                 alt="Beach Elegance Process" 
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
               />
@@ -29,7 +29,7 @@ export const About: React.FC = () => {
           <div className="group">
             <div className="aspect-[4/3] overflow-hidden rounded-lg mb-6 gold-border gold-hover transition-all duration-500">
               <img 
-                src="../ResinTableImages/LongResinTable.webp" 
+                src="/ResinTableImages/LongResinTable.webp" 
                 alt="Aquatic Serenity Process" 
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
               />
